@@ -1,4 +1,4 @@
-# Subash Dada Gym
+# Gym
 
 Monorepo for the public marketing site and the logged-in gym app.
 
