@@ -1,0 +1,22 @@
+{
+  "name": "subash-dada-gym",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces --if-present",
+    "dev:website": "npm run dev -w @gym/website",
+    "dev:webapp": "npm run dev -w @gym/webapp",
+    "dev:api": "npm run dev -w @gym/api",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present"
+  },
+  "overrides": {
+    "three": "0.182.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

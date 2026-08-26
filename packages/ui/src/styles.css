@@ -1,0 +1,23 @@
+:root {
+  --gym-bg: #07080b;
+  --gym-surface: #14171c;
+  --gym-text: #f7f4ef;
+  --gym-muted: #b7b0a6;
+  --gym-accent: #ffb703;
+  --gym-accent-ink: #1a1200;
+  --gym-lava: #ff3b1f;
+  --gym-border: #2a2220;
+  --gym-font-display: "Bebas Neue", "Arial Narrow", Impact, sans-serif;
+  --gym-font-body: "DM Sans", "Helvetica Neue", Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--gym-font-body);
+  background: var(--gym-bg);
+  color: var(--gym-text);
+}
